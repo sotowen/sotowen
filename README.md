@@ -15,7 +15,7 @@ Welcome to my Github profile! I'm a engineer in Mechatronics 🤖 currently spec
 📈 Background in fabrication, R&D for ✈ Aerospace & 🚗 Automotive Industries
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-javier-soto/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/sotowen)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sotowen)
 [![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:franck.javier.soto@gmail.com)
 
 ---
